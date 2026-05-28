@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="agencyGradient" x1="8" y1="8" x2="56" y2="56">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="#0B0B0F" />
+  <rect
+    x="4"
+    y="4"
+    width="56"
+    height="56"
+    rx="18"
+    stroke="url(#agencyGradient)"
+    stroke-width="2.5"
+  />
+  <path
+    d="M20 42L30.5 20H34L44 42H39.5L36.8 35.7H27.1L24.4 42H20ZM28.7 32.1H35.2L32 24.5L28.7 32.1Z"
+    fill="#FFFFFF"
+  />
+</svg>

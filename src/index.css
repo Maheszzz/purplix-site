@@ -1,0 +1,95 @@
+:root {
+  --bg: #0b0b0f;
+  --surface: #13131a;
+  --surface-glass: rgba(255, 255, 255, 0.05);
+  --text: #d7d9e4;
+  --text-h: #ffffff;
+  --text-muted: #9ca3b5;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --accent: #7c3aed;
+  --accent-alt: #2563eb;
+  --accent-soft: #b9a4ff;
+  --accent-bg: rgba(124, 58, 237, 0.2);
+  --accent-border: rgba(124, 58, 237, 0.55);
+  --shadow: 0 14px 40px rgba(11, 11, 15, 0.45);
+  --shadow-soft: 0 10px 26px rgba(11, 11, 15, 0.35);
+  --transition: 260ms ease;
+
+  --sans:
+    'Inter', 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial,
+    sans-serif;
+
+  font-family: var(--sans);
+  line-height: 1.55;
+  letter-spacing: 0.01em;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(
+      circle at 80% -10%,
+      rgba(124, 58, 237, 0.18),
+      transparent 36%
+    ),
+    radial-gradient(circle at 20% 0%, rgba(37, 99, 235, 0.12), transparent 38%),
+    var(--bg);
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: var(--text-h);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 6vw, 4.2rem);
+  max-width: 14ch;
+  margin-inline: auto;
+}
+
+h2 {
+  font-size: clamp(1.45rem, 3.2vw, 2.2rem);
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: clamp(1.04rem, 2vw, 1.26rem);
+  margin-bottom: 10px;
+}
+
+p {
+  margin: 0;
+  color: var(--text);
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--accent-soft);
+  outline-offset: 2px;
+}
