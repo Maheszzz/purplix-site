@@ -1,5 +1,16 @@
+export const brand = {
+  name: 'PURPLIX',
+  tagline: 'DESIGN. DEVELOP. DELIVER.',
+  logo: '/purplix-logo.png',
+  logoIcon: '/purplix-icon.svg',
+  logoAlt: 'PURPLIX — Design. Develop. Deliver.',
+  siteTitle: 'PURPLIX | Design. Develop. Deliver.',
+  siteDescription:
+    'Premium digital growth partner for design, development, SEO/AEO, and performance marketing.',
+}
+
 export const trustStats = [
-  { label: 'Projects Built', value: 15, suffix: '+' },
+  { label: 'Projects Built', value: 19, suffix: '+' },
   { label: 'UI Components Shipped', value: 10, suffix: '+' },
   { label: 'Backend Performance Boost', value: 30, suffix: '%' },
   { label: 'Internships Completed', value: 2, suffix: '' },
@@ -69,6 +80,29 @@ export const services = [
   },
 ]
 
+export const teamMembers = [
+  {
+    name: 'Maheswaran M',
+    handle: 'Maheszzz',
+    role: 'Full Stack Developer',
+    location: 'Tamil Nadu, India',
+    bio: 'Frontend-focused full stack developer specializing in React.js, Next.js, FastAPI, and scalable product delivery.',
+    github: 'https://github.com/Maheszzz',
+    avatarUrl: 'https://avatars.githubusercontent.com/u/198480377?v=4',
+    skills: ['React.js', 'Next.js', 'FastAPI', 'MySQL', 'Performance Engineering'],
+  },
+  {
+    name: 'Jeron Roy S',
+    handle: 'Jeron10',
+    role: 'Frontend Developer',
+    location: 'Coimbatore, India',
+    bio: 'Front-end developer building responsive web applications with HTML, CSS, and JavaScript. Focused on clean UI, DOM-driven interactivity, and practical product delivery.',
+    github: 'https://github.com/Jeron10',
+    avatarUrl: 'https://avatars.githubusercontent.com/u/157784955?v=4',
+    skills: ['HTML', 'CSS', 'JavaScript', 'Responsive Design', 'DOM Manipulation', 'Git'],
+  },
+]
+
 export const portfolioItems = [
   {
     name: 'College Pass System (QR Verification)',
@@ -76,6 +110,7 @@ export const portfolioItems = [
     result: 'Automated approval workflow',
     note: 'Built secure QR-based OD flow with real-time communication features.',
     image: '/portfolio/college-pass-system.png',
+    author: 'Maheswaran M',
   },
   {
     name: 'Food Base Management API',
@@ -83,6 +118,7 @@ export const portfolioItems = [
     result: 'Secure API architecture',
     note: 'FastAPI + MySQL backend with protected endpoints and reporting modules.',
     image: '/portfolio/food-base-management.png',
+    author: 'Maheswaran M',
   },
   {
     name: 'React UI Systems Across Internships',
@@ -90,6 +126,46 @@ export const portfolioItems = [
     result: '10+ components shipped',
     note: 'Delivered reusable responsive UI components in agile sprint cycles.',
     image: '/portfolio/react-ui-systems.png',
+    author: 'Maheswaran M',
+  },
+]
+
+export const teamPortfolioItems = [
+  {
+    name: 'Income & Expense Calculator',
+    industry: 'FinTech Utility',
+    result: 'Practical budgeting workflow',
+    note: 'JavaScript expense tracking application with income/expense logic and interactive UI.',
+    repoUrl: 'https://github.com/Jeron10/IncomeExpenseCalculator',
+    author: 'Jeron Roy S',
+    tech: ['JavaScript', 'HTML', 'CSS'],
+  },
+  {
+    name: 'Memory Card Game',
+    industry: 'Interactive Web App',
+    result: 'Engaging DOM-driven gameplay',
+    note: 'Interactive memory game built with JavaScript, focused on state handling and user feedback.',
+    repoUrl: 'https://github.com/Jeron10/memory-game',
+    author: 'Jeron Roy S',
+    tech: ['JavaScript'],
+  },
+  {
+    name: 'Travel Landing Experience',
+    industry: 'Responsive Web Design',
+    result: 'Mobile-first layout execution',
+    note: 'Responsive travel-themed web design project emphasizing layout, spacing, and visual hierarchy.',
+    repoUrl: 'https://github.com/Jeron10/travel',
+    author: 'Jeron Roy S',
+    tech: ['CSS', 'HTML'],
+  },
+  {
+    name: 'JavaScript Fundamentals Lab',
+    industry: 'Learning & Practice',
+    result: 'Core JS concept demos',
+    note: 'JavaScript fundamentals and DOM manipulation practice projects from pinned GitHub work.',
+    repoUrl: 'https://github.com/Jeron10/JavaScript',
+    author: 'Jeron Roy S',
+    tech: ['JavaScript'],
   },
 ]
 
@@ -172,6 +248,13 @@ export const caseStudies = [
       'Optimized UI flow, API integration, and page performance with mobile-first improvements.',
     result: 'Higher-quality lead capture and improved page responsiveness.',
   },
+  {
+    client: 'PURPLIX Frontend Delivery (@Jeron10)',
+    problem: 'Needed production-style frontend apps with responsive UI and JavaScript interactivity.',
+    solution:
+      'Built and shipped open-source projects including expense tracking, memory game, and responsive travel landing layouts.',
+    result: 'Verified GitHub portfolio with reusable frontend execution patterns.',
+  },
 ]
 
 export const testimonials = [
@@ -239,6 +322,7 @@ export const whyChooseUs = [
 
 export const profileLinks = {
   github: 'https://github.com/Maheszzz',
+  teamGithub: 'https://github.com/Jeron10',
   email: 'mailto:maheswaran2527@gmail.com',
   linkedin: 'https://www.linkedin.com/in/replace-with-your-linkedin/',
 }

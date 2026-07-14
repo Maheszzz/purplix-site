@@ -116,16 +116,78 @@ video {
   gap: 8px;
 }
 
-.brand-mark {
-  display: inline-grid;
-  place-items: center;
-  width: 22px;
-  height: 22px;
-  border-radius: 7px;
-  background: linear-gradient(135deg, var(--accent), var(--accent-alt));
-  font-size: 0.7rem;
+.brand-icon {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-size: 1.02rem;
+  letter-spacing: 0.14em;
+  background: linear-gradient(120deg, #fff 40%, #b89cff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-logo {
+  display: block;
+  height: clamp(30px, 4.2vw, 40px);
+  width: auto;
+  max-width: min(220px, 42vw);
+  object-fit: contain;
+  object-position: left center;
+}
+
+.hero-brand {
+  margin-bottom: 20px;
+}
+
+.hero-brand-logo {
+  display: block;
+  width: min(100%, 420px);
+  height: auto;
+  max-height: clamp(88px, 14vw, 148px);
+  object-fit: contain;
+  object-position: left center;
+  mix-blend-mode: screen;
+  clip-path: inset(0 0 18% 0);
+  margin-bottom: -6%;
+}
+
+.service-card-page {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.service-page-cta {
+  margin-top: auto;
+  color: #c4b6ff;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.service-page-cta:hover {
   color: #fff;
-  box-shadow: 0 6px 14px rgba(103, 78, 255, 0.42);
+}
+
+.site-shell.page-home {
+  --page-glow-primary: rgba(124, 58, 237, 0.38);
+  --page-glow-secondary: rgba(91, 33, 182, 0.22);
+  --nav-active-border: rgba(147, 105, 255, 0.6);
+  --nav-active-bg: rgba(123, 79, 255, 0.22);
+  --nav-active-shadow: rgba(106, 82, 255, 0.32);
+}
+
+.footer-tagline {
+  margin-top: 6px;
+  letter-spacing: 0.18em;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  color: #b8a8f8;
 }
 
 .top-nav nav {
@@ -1076,6 +1138,42 @@ video {
   border-color: var(--accent-border);
 }
 
+.portfolio-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.portfolio-media .portfolio-image,
+.portfolio-media .image-placeholder {
+  margin-bottom: 0;
+  transition: transform 420ms ease;
+}
+
+.portfolio-card:hover .portfolio-media .portfolio-image,
+.portfolio-card:hover .portfolio-media .image-placeholder {
+  transform: scale(1.06);
+}
+
+.portfolio-media-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 11, 15, 0) 35%,
+    rgba(76, 45, 168, 0.42) 72%,
+    rgba(20, 36, 92, 0.72) 100%
+  );
+  opacity: 0.45;
+  transition: opacity 320ms ease;
+  pointer-events: none;
+}
+
+.portfolio-card:hover .portfolio-media-overlay {
+  opacity: 0.82;
+}
+
 .image-placeholder {
   min-height: 150px;
   border-radius: 14px;
@@ -1093,13 +1191,105 @@ video {
   border: 1px dashed var(--border-strong);
 }
 
+.team-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(240px, 1fr));
+}
+
+.team-card {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.team-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-border);
+}
+
+.team-card-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.team-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  border: 2px solid rgba(163, 145, 255, 0.45);
+  box-shadow: 0 10px 22px rgba(54, 44, 128, 0.35);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.team-location {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.team-portfolio-head {
+  margin-top: 34px;
+}
+
+.team-portfolio-head a {
+  color: #c4b6ff;
+}
+
+.portfolio-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.portfolio-author {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #b7c4ff;
+}
+
+.portfolio-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.portfolio-tech span {
+  font-size: 0.72rem;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(163, 145, 255, 0.28);
+  color: #d3dcff;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.portfolio-repo-link {
+  margin-top: 4px;
+  color: #b8a8ff;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.portfolio-repo-link:hover {
+  color: #fff;
+}
+
+.repo-placeholder {
+  min-height: 140px;
+}
+
 .portfolio-image {
   width: 100%;
   min-height: 150px;
   max-height: 220px;
   object-fit: cover;
   border-radius: 14px;
-  margin-bottom: 12px;
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
@@ -1385,6 +1575,7 @@ video {
   .why-grid,
   .testimonial-grid,
   .blog-list,
+  .team-grid,
   .process-line,
   .logo-grid,
   .dashboard-metrics {
@@ -1481,6 +1672,17 @@ video {
     gap: 16px;
   }
 
+  .hero-brand {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 14px;
+  }
+
+  .hero-brand-logo {
+    object-position: center;
+    max-height: 108px;
+  }
+
   .hero-copy h1 {
     font-size: clamp(1.9rem, 10vw, 2.9rem);
     max-width: 100%;
@@ -1553,7 +1755,7 @@ video {
 
   .metric-card,
   .service-card,
-  .portfolio-card,
+ye  .portfolio-card,
   .case-card,
   .testimonial-card {
     padding: 14px;

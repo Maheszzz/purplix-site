@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="10" y1="20" x2="60" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9B6DFF"/>
+      <stop offset="100%" stop-color="#6B3FA0"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="60" y1="10" x2="110" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C9A0FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="60" y1="40" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+  </defs>
+  <!-- Left arm of "P" -->
+  <path d="M20 30 L20 95 L42 80 L42 45 L20 30Z" fill="url(#g1)"/>
+  <!-- Top right arm -->
+  <path d="M42 25 L42 55 L68 40 L90 55 L90 25 L68 10 L42 25Z" fill="url(#g2)"/>
+  <!-- Bottom right arm -->
+  <path d="M68 40 L42 55 L42 80 L68 95 L90 80 L90 55 L68 40Z" fill="url(#g3)"/>
+  <!-- Highlight on top face -->
+  <path d="M42 25 L68 10 L90 25 L68 40 L42 25Z" fill="rgba(255,255,255,0.15)"/>
+</svg>
